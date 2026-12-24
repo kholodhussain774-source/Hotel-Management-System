@@ -206,3 +206,12 @@ CREATE TABLE Customer_Employee_Service (
     FOREIGN KEY (emp_id) REFERENCES Employee(emp_id)
 );
 GO
+ALTER TABLE Employee
+ADD CONSTRAINT FK_Employee_Leader
+FOREIGN KEY (leader_id)
+REFERENCES Employee(emp_id);
+
+ALTER TABLE Department
+ADD CONSTRAINT FK_Department_Leader
+FOREIGN KEY (leader_id)
+REFERENCES Employee(emp_id);
