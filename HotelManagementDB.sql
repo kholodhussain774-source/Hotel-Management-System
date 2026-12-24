@@ -215,3 +215,24 @@ ALTER TABLE Department
 ADD CONSTRAINT FK_Department_Leader
 FOREIGN KEY (leader_id)
 REFERENCES Employee(emp_id);
+-- Data Validation Constraints
+
+ALTER TABLE Room
+ADD CONSTRAINT UQ_Room_Number
+UNIQUE (room_number);
+
+ALTER TABLE Customer
+ADD CONSTRAINT UQ_Customer_Email
+UNIQUE (email);
+
+ALTER TABLE Feedback
+ADD CONSTRAINT CHK_Feedback_Rate
+CHECK (rate BETWEEN 1 AND 5);
+
+ALTER TABLE Booking
+ADD CONSTRAINT CHK_Booking_Dates
+CHECK (checkout_date > checkin_date);
+
+ALTER TABLE Payment
+ADD CONSTRAINT CHK_Payment_Amount
+CHECK (pay_paid >= 0);
