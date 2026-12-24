@@ -44,3 +44,29 @@ GO
 SELECT SUM(pay_paid) AS Total_Payments
 FROM Payment;
 GO
+-- 8. Total Revenue
+SELECT SUM(pay_paid) AS Total_Revenue
+FROM Payment;
+
+-- 9. Number of Customers
+SELECT COUNT(*) AS Total_Customers
+FROM Customer;
+
+-- 10. Number of Bookings
+SELECT COUNT(*) AS Total_Bookings
+FROM Booking;
+
+-- 11. Most Reserved Rooms
+SELECT 
+    room_id,
+    COUNT(*) AS Total_Bookings
+FROM Booking
+GROUP BY room_id
+ORDER BY Total_Bookings DESC;
+
+-- 12. Revenue by Payment Method
+SELECT
+    pay_method,
+    SUM(pay_paid) AS Total_Revenue
+FROM Payment
+GROUP BY pay_method;
