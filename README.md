@@ -43,3 +43,10 @@ The project includes an ER Diagram and Database Schema.
 
 ## Author
 Kholold Hussien Mohamed
+## Project Diagrams
+
+### Database Schema
+![Database Schema](Schema.png)
+
+### Entity Relationship Diagram
+![ERD](ERD.png)
