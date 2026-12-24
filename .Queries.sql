@@ -70,3 +70,15 @@ SELECT
     SUM(pay_paid) AS Total_Revenue
 FROM Payment
 GROUP BY pay_method;
+-- 13. Monthly Revenue Analysis
+SELECT
+    YEAR(pay_date) AS Payment_Year,
+    MONTH(pay_date) AS Payment_Month,
+    SUM(pay_paid) AS Monthly_Revenue
+FROM Payment
+GROUP BY
+    YEAR(pay_date),
+    MONTH(pay_date)
+ORDER BY
+    Payment_Year,
+    Payment_Month;
