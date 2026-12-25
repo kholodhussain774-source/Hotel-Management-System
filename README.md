@@ -50,3 +50,6 @@ Kholold Hussien Mohamed
 
 ### Entity Relationship Diagram
 ![ERD](ERD.png)
+## Documentation
+
+For detailed project information, database structure, and SQL concepts, see [Project Documentation](PROJECT_DOCUMENTATION.md).
